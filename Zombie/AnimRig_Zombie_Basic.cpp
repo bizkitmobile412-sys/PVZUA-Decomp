@@ -6,7 +6,7 @@
 void AnimRig_Zombie_Basic::Eating()
 {
 	NitrogenAnimHandler::Speed("regular");
-	NitrogenAnimHandler::RepeatsUntlStop(true);
+	NitrogenAnimHandler::RepeatsUntilStop(true);
 	NitrogenCompressing::AndroidCompressAnim(true);
 	DamageBasics::DamageNum(100);
 }
