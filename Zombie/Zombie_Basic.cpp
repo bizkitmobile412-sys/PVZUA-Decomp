@@ -12,6 +12,13 @@ void Zombie_Basic::Functions()
     ZombieActions::DisplayHealthBar(false);
 }
 
+void Zombie_Basic::Variants()
+{
+    ZombieBases::FlagType(tutorial);
+    ZombieBases::Armor1Type(tutorial);
+    ZombieBases::Armor2Type(tutorial);
+}
+
 void Zombie_Basic::Playbacks()
 {
     FileFinder::FindAnimRig("AnimRig_Zombie_Basic.cpp");
