@@ -3,7 +3,7 @@
 
 #include "PvZTrilogyBases.h"
 
-void TrilogyEngineBase::LoadLawnAssets(GameMode mode)
+void TrilogyBaseEngine::LoadLawnAssets(GameMode mode)
 {
     switch (mode)
     {
@@ -33,13 +33,13 @@ void TrilogyEngineBase::LoadLawnAssets(GameMode mode)
     }
 }
 
-void TrilogyEngineBase::InitializeAudio()
+void TrilogyBaseEngine::InitializeAudio()
 {
     NitrogenBasic::AudioCompress(true);
     NitrogenBasic::AudioFormatAccept(AudioFormat::MP3);
 }
 
-void TrilogyEngineBase::InitializeAnimations()
+void TrilogyBaseEngine::InitializeAnimations()
 {
     constexpr int kPlantCount  = 119;
     constexpr int kZombieCount = 279;
@@ -51,7 +51,7 @@ void TrilogyEngineBase::InitializeAnimations()
     NitrogenAnimBasics::LoadSlowAnim();
 }
 
-void TrilogyEngineBase::InitializeMaps()
+void TrilogyBaseEngine::InitializeMaps()
 {
     New_NitrogenBasics::MapsLoad(
         Tutorial, China, Xyj, Egypt, Kingdom, Arab,
