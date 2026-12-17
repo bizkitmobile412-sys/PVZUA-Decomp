@@ -18,6 +18,6 @@ void Zombie_Basic::Playbacks()
     AlmanacBook::Viewable(true);
     AlmanacBook::Title(NitrogenTextMagic::TitleText(L"普通僵尸"));
     AlmanacBook::Stats(hp_low, eat_low, special_none);
-    AlmanacBook::DescriptionOne(NitrogenTextMagic::TitleText(L"僵尸族群中的一名普通僵尸。"));
-    AlmanacBook::DescriptionTwo(NitrogenTextMagic::TitleText(L"他想成为电影明星，但他的名字太古怪了。他的名字叫“法式吐司”。"));
+    AlmanacBook::DescriptionOne(NitrogenTextMagic::ContentText(L"僵尸族群中的一名普通僵尸。"));
+    AlmanacBook::DescriptionTwo(NitrogenTextMagic::ContentText(L"他想成为电影明星，但他的名字太古怪了。他的名字叫“法式吐司”。"));
 }
